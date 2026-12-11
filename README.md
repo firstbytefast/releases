@@ -56,6 +56,13 @@ Each release has a `SHA256SUMS` file.
 sha256sum -c SHA256SUMS --ignore-missing
 ```
 
+## Licence
+
+All files in these releases are under the FirstByte SDK Licence. Read it in
+[LICENSE](LICENSE). When you download, install or use the files, you accept it.
+The native libraries and the `fb` tool contain parts from other parties. Their
+licences are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
 ## Help
 
 Documentation: https://firstbyte.fast
